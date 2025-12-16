@@ -34,7 +34,7 @@ En esta octava semana se desarrolla la actividad “Integrando interfaces, polim
 #### Como ejecutar metodo Main 
 1-Clonar o descargar el proyecto en tu computador.
 ```
-https://github.com/benjapineiro/SalmonttApp-S8
+https://github.com/benjapineiro/SalmonttApp-S8.git
 ```
 2-Abrir el proyecto en tu IDE.
 
